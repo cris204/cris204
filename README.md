@@ -34,6 +34,14 @@ I enjoy turning complex requirements into clear, responsive experiences: gamepla
 | Services & integration | REST APIs, PlayFab, Azure |
 | Development tools | Git, SVN, DOTween, TextMesh Pro, Spine |
 
+## Professional projects
+
+My professional work includes contributions to **Everseed, Farm Frens, Fate Arena, and Orbit Outlaws**, along with interactive 3D tools and VR training simulators.
+
+Visit my portfolio to explore my professional projects and learn more about my contributions.
+
+### [🎮 Explore my professional work →](https://cristianmunoz.me)
+
 ## Public projects
 
 These repositories include personal projects, prototypes, and experiments.
