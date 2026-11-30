@@ -36,9 +36,18 @@ I enjoy turning complex requirements into clear, responsive experiences: gamepla
 
 ## Professional projects
 
-My professional work includes contributions to **Everseed, Farm Frens, Fate Arena, and Orbit Outlaws**, along with interactive 3D tools and VR training simulators.
+I've contributed to the following games, along with interactive 3D tools and VR training simulators.
 
-Visit my portfolio to explore my professional projects and learn more about my contributions.
+| Project | Official link |
+| --- | --- |
+| **Farm Frens** | [Play Farm Frens](https://game.farmfrens.com/) |
+| **Everseed** | [Everseed at Amihan Entertainment](https://amihan.gg/) |
+| **Fate Arena** | [Steam Community](https://steamcommunity.com/app/1248650/) |
+| **Orbit Outlaws** | [View on Steam](https://store.steampowered.com/app/1319100/Orbit_Outlaws/) |
+
+**Companies I've worked with:** [Amihan Entertainment](https://amihan.gg/) · [WillDom](https://willdom.com/)
+
+Visit my portfolio to learn more about my contributions and explore additional professional work.
 
 ### [🎮 Explore my professional work →](https://cristianmunoz.me)
 
